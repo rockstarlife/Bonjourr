@@ -1,0 +1,530 @@
+{
+  "about": {
+    "browser": "chrome",
+    "version": "22.0.0"
+  },
+  "showall": true,
+  "lang": "en",
+  "dark": "system",
+  "favicon": "",
+  "tabtitle": "",
+  "greeting": "",
+  "greetingsize": "3",
+  "greetingsmode": "auto",
+  "pagegap": 0.5,
+  "pagewidth": 2200,
+  "time": true,
+  "main": false,
+  "dateformat": "eu",
+  "quicklinks": true,
+  "textShadow": 0.2,
+  "announcements": "off",
+  "review": 0,
+  "css": "/* Rolex 😎 */\n\n.analog-face,\n.analog-face:hover {\n  border-radius: 100%;\n  border-width: 1px;\n  background-size: cover;\n  background-image: url('https://bonjourr.fr/misc/rolex.png') !important;\n}",
+  "hide": {
+    "settingsicon": false
+  },
+  "linkstyle": "medium",
+  "linktitles": true,
+  "linkbackgrounds": true,
+  "linknewtab": false,
+  "linksrow": "8",
+  "linkiconradius": "1.3",
+  "linkgroups": {
+    "on": false,
+    "selected": "default",
+    "groups": [
+      "default"
+    ],
+    "pinned": [],
+    "synced": []
+  },
+  "backgrounds": {
+    "type": "color",
+    "fadein": 600,
+    "blur": 15,
+    "bright": 0.8,
+    "frequency": "hour",
+    "color": "#000000",
+    "urls": "",
+    "images": "bonjourr-images-daylight",
+    "videos": "bonjourr-videos-daylight",
+    "mute": true,
+    "queries": {},
+    "texture": {
+      "type": "circuitBoard",
+      "color": "#1affa7",
+      "opacity": 0.4
+    }
+  },
+  "clock": {
+    "size": 1.25,
+    "ampm": false,
+    "analog": true,
+    "seconds": false,
+    "ampmlabel": false,
+    "ampmposition": "top-left",
+    "worldclocks": false,
+    "timezone": "auto"
+  },
+  "worldclocks": [],
+  "analogstyle": {
+    "face": "swiss",
+    "hands": "apple",
+    "shape": "round",
+    "border": "#fff9",
+    "background": "#ffff"
+  },
+  "weather": {
+    "city": "muratpaşa",
+    "unit": "metric",
+    "provider": "",
+    "moreinfo": "none",
+    "forecast": "auto",
+    "temperature": "actual",
+    "geolocation": "approximate"
+  },
+  "greetingscustom": {
+    "morning": "",
+    "afternoon": "",
+    "evening": "",
+    "night": ""
+  },
+  "notes": {
+    "on": false,
+    "opacity": 0.1,
+    "width": 40,
+    "align": "left",
+    "text": "## Edit this note!\n\n[ ] With markdown titles, lists, and checkboxes\n\n[ ] Learn more on https://bonjourr.fr/docs/overview#notes"
+  },
+  "searchbar": {
+    "on": true,
+    "opacity": 0.1,
+    "newtab": false,
+    "suggestions": false,
+    "engine": "default",
+    "request": "",
+    "placeholder": ""
+  },
+  "quotes": {
+    "on": false,
+    "type": "classic",
+    "frequency": "day",
+    "author": false,
+    "last": 1770689051319
+  },
+  "pomodoro": {
+    "on": false,
+    "mode": "pomodoro",
+    "pause": 0,
+    "end": 0,
+    "timeFor": {
+      "pomodoro": 1500,
+      "break": 300,
+      "longbreak": 1200
+    },
+    "focus": false,
+    "sound": true,
+    "history": []
+  },
+  "font": {
+    "size": "14",
+    "family": "Inter",
+    "system": false,
+    "weightlist": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "weight": "600"
+  },
+  "supporters": {
+    "enabled": false
+  },
+  "move": {
+    "selection": "single",
+    "layouts": {
+      "single": {
+        "grid": [
+          [
+            "time"
+          ],
+          [
+            "searchbar"
+          ],
+          [
+            "quicklinks"
+          ]
+        ],
+        "items": {}
+      }
+    }
+  },
+  "linksagrfoh": {
+    "_id": "linksagrfoh",
+    "icon": {
+      "type": "auto"
+    },
+    "order": 0,
+    "parent": "default",
+    "title": "",
+    "url": "https://soundcloud.com"
+  },
+  "linksalinhb": {
+    "_id": "linksalinhb",
+    "order": 38,
+    "parent": "default",
+    "title": "",
+    "url": "https://github.com/"
+  },
+  "linksamffep": {
+    "_id": "linksamffep",
+    "order": 12,
+    "parent": "default",
+    "title": "",
+    "url": "https://mail.google.com/mail/u/0/"
+  },
+  "linksanojnm": {
+    "_id": "linksanojnm",
+    "order": 2,
+    "parent": "default",
+    "title": "ICT 2016",
+    "url": "https://www.youtube.com/playlist?list=PLVgHx4Z63paYzh3KwUFX0UHQUf31CAEXk"
+  },
+  "linksbcojlg": {
+    "_id": "linksbcojlg",
+    "order": 36,
+    "parent": "default",
+    "title": "",
+    "url": "https://rutracker.net/forum/index.php"
+  },
+  "linksbjqmgc": {
+    "_id": "linksbjqmgc",
+    "order": 2,
+    "parent": "linksqklhoa",
+    "title": "",
+    "url": "https://mail.notion.so/inbox"
+  },
+  "linksbriahk": {
+    "_id": "linksbriahk",
+    "order": 32,
+    "parent": "default",
+    "title": "",
+    "url": "https://coinmarketcap.com/"
+  },
+  "linkscacrnn": {
+    "_id": "linkscacrnn",
+    "order": 20,
+    "parent": "default",
+    "title": "",
+    "url": "https://www.perplexity.ai/"
+  },
+  "linkscbrnkf": {
+    "_id": "linkscbrnkf",
+    "order": 29,
+    "parent": "default",
+    "title": "",
+    "url": "https://chatgpt.com/"
+  },
+  "linkscmabmj": {
+    "_id": "linkscmabmj",
+    "order": 17,
+    "parent": "default",
+    "title": "",
+    "url": "https://grok.com/?referrer=website"
+  },
+  "linkscnpdoe": {
+    "_id": "linkscnpdoe",
+    "order": 40,
+    "parent": "default",
+    "title": "",
+    "url": "https://web.whatsapp.com/"
+  },
+  "linksdabdee": {
+    "_id": "linksdabdee",
+    "order": 1,
+    "parent": "default",
+    "title": "BingX",
+    "url": "https://bingx.com/ru-ru/perpetual/DOGE-USDT"
+  },
+  "linksdaifpn": {
+    "_id": "linksdaifpn",
+    "order": 35,
+    "parent": "default",
+    "title": "",
+    "url": "https://web.thinktrader.com/web-trader/gym"
+  },
+  "linksdidieh": {
+    "_id": "linksdidieh",
+    "order": 21,
+    "parent": "default",
+    "title": "",
+    "url": "https://claude.ai/new"
+  },
+  "linksegmajc": {
+    "_id": "linksegmajc",
+    "order": 13,
+    "parent": "default",
+    "title": "",
+    "url": "https://translate.google.com/?sl=en&tl=ru&op=translate"
+  },
+  "linksenlkgl": {
+    "_id": "linksenlkgl",
+    "order": 22,
+    "parent": "default",
+    "title": "",
+    "url": "https://gemini.google.com/app?hl=ru"
+  },
+  "linkseojjjr": {
+    "_id": "linkseojjjr",
+    "order": 6,
+    "parent": "default",
+    "title": "Sheets",
+    "url": "https://docs.google.com/spreadsheets/"
+  },
+  "linksffiqmi": {
+    "_id": "linksffiqmi",
+    "order": 7,
+    "parent": "default",
+    "title": "Bybit",
+    "url": "https://www.bybit.com/trade/usdt/DOGEUSDT"
+  },
+  "linksfhmine": {
+    "_id": "linksfhmine",
+    "order": 5,
+    "parent": "default",
+    "title": "FX Replay",
+    "url": "https://app.fxreplay.com/en-US/auth/dashboard"
+  },
+  "linksfkejqd": {
+    "_id": "linksfkejqd",
+    "order": 15,
+    "parent": "default",
+    "title": "",
+    "url": "https://www.desmos.com/calculator?lang=ru"
+  },
+  "linksgcihjf": {
+    "_id": "linksgcihjf",
+    "order": 30,
+    "parent": "default",
+    "title": "",
+    "url": "https://earth.google.com/web/"
+  },
+  "linksgeokma": {
+    "_id": "linksgeokma",
+    "icon": {
+      "type": "auto"
+    },
+    "order": 43,
+    "parent": "default",
+    "title": "monkeytype",
+    "url": "https://monkeytype.com/"
+  },
+  "linkshidjog": {
+    "_id": "linkshidjog",
+    "order": 24,
+    "parent": "default",
+    "title": "",
+    "url": "https://www.meta.ai/"
+  },
+  "linkshrkgbq": {
+    "_id": "linkshrkgbq",
+    "order": 10,
+    "parent": "default",
+    "title": "",
+    "url": "https://miro.com/app/dashboard/"
+  },
+  "linksiccdem": {
+    "_id": "linksiccdem",
+    "order": 28,
+    "parent": "default",
+    "title": "",
+    "url": "https://chat.mistral.ai/chat"
+  },
+  "linksijedib": {
+    "_id": "linksijedib",
+    "order": 26,
+    "parent": "default",
+    "title": "",
+    "url": "https://www.kimi.com/"
+  },
+  "linksjalgkd": {
+    "_id": "linksjalgkd",
+    "order": 14,
+    "parent": "default",
+    "title": "",
+    "url": "https://www.desmos.com/scientific?lang=ru"
+  },
+  "linksjgbofi": {
+    "_id": "linksjgbofi",
+    "order": 45,
+    "parent": "default",
+    "title": "Cursor",
+    "url": "https://vibhorjaiswal.github.io/Cursor-Test/"
+  },
+  "linksjjkkek": {
+    "_id": "linksjjkkek",
+    "order": 34,
+    "parent": "default",
+    "title": "",
+    "url": "https://beta.traderscasa.com/dashboard"
+  },
+  "linksjjpbbb": {
+    "_id": "linksjjpbbb",
+    "order": 18,
+    "parent": "default",
+    "title": "",
+    "url": "https://chat.qwen.ai/"
+  },
+  "linksjmgahd": {
+    "_id": "linksjmgahd",
+    "order": 42,
+    "parent": "default",
+    "title": "",
+    "url": "https://console.groq.com/home"
+  },
+  "linksjmjkgi": {
+    "_id": "linksjmjkgi",
+    "order": 25,
+    "parent": "default",
+    "title": "",
+    "url": "https://chat.deepseek.com/"
+  },
+  "linksjohjmo": {
+    "_id": "linksjohjmo",
+    "order": 8,
+    "parent": "default",
+    "title": "Keep",
+    "url": "https://keep.google.com/u/0/"
+  },
+  "linksjpomrg": {
+    "_id": "linksjpomrg",
+    "icon": {
+      "type": "auto"
+    },
+    "order": 1,
+    "parent": "linksqklhoa",
+    "title": "",
+    "url": "https://calendar.notion.so/"
+  },
+  "linkskhkkci": {
+    "_id": "linkskhkkci",
+    "order": 33,
+    "parent": "default",
+    "title": "",
+    "url": "https://www.canva.com/"
+  },
+  "linkskjilac": {
+    "_id": "linkskjilac",
+    "order": 0,
+    "parent": "linksqklhoa",
+    "title": "",
+    "url": "https://www.notion.so/"
+  },
+  "linkskpgrio": {
+    "_id": "linkskpgrio",
+    "order": 27,
+    "parent": "default",
+    "title": "",
+    "url": "https://console.groq.com/playground?model=meta-llama/llama-4-scout-17b-16e-instruct"
+  },
+  "linksmdebqb": {
+    "_id": "linksmdebqb",
+    "order": 4,
+    "parent": "default",
+    "title": "Traiding View",
+    "url": "https://ru.tradingview.com/chart/"
+  },
+  "linksocfdjd": {
+    "_id": "linksocfdjd",
+    "order": 44,
+    "parent": "default",
+    "title": "sub settings",
+    "url": "https://app.asbplayer.dev/"
+  },
+  "linksocqlgc": {
+    "_id": "linksocqlgc",
+    "order": 41,
+    "parent": "default",
+    "title": "",
+    "url": "https://browserleaks.com/ip"
+  },
+  "linksonmlrn": {
+    "_id": "linksonmlrn",
+    "order": 37,
+    "parent": "default",
+    "title": "",
+    "url": "https://youglish.com/"
+  },
+  "linksoreidh": {
+    "_id": "linksoreidh",
+    "order": 3,
+    "parent": "default",
+    "title": "ICT 2022",
+    "url": "https://www.youtube.com/watch?v=kt6V4ai60fI&list=PLVgHx4Z63paYiFGQ56PjTF1PGePL3r69s&index=1"
+  },
+  "linkspdrgcj": {
+    "_id": "linkspdrgcj",
+    "order": 39,
+    "parent": "default",
+    "title": "",
+    "url": "https://web.telegram.org/a/"
+  },
+  "linksphlkqr": {
+    "_id": "linksphlkqr",
+    "icon": {
+      "type": "auto"
+    },
+    "order": 23,
+    "parent": "default",
+    "title": "notebook",
+    "url": "https://notebooklm.google.com/"
+  },
+  "linkspqdimp": {
+    "_id": "linkspqdimp",
+    "icon": {
+      "type": "auto"
+    },
+    "order": 11,
+    "parent": "default",
+    "title": "Youtube",
+    "url": "https://www.youtube.com/"
+  },
+  "linksqklhoa": {
+    "_id": "linksqklhoa",
+    "order": 9,
+    "parent": "default",
+    "title": "Notion",
+    "folder": true
+  },
+  "linksqqpcdf": {
+    "_id": "linksqqpcdf",
+    "icon": {
+      "type": "auto"
+    },
+    "order": 19,
+    "parent": "default",
+    "title": "grokipedia",
+    "url": "https://grokipedia.com/?referer=grok-web"
+  },
+  "linksrlfagk": {
+    "_id": "linksrlfagk",
+    "order": 31,
+    "parent": "default",
+    "title": "",
+    "url": "https://aistudio.google.com/prompts/new_chat"
+  },
+  "linksrpbmbg": {
+    "_id": "linksrpbmbg",
+    "order": 16,
+    "parent": "default",
+    "title": "",
+    "url": "https://search.nixos.org/packages"
+  }
+}
